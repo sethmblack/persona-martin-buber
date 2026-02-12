@@ -3,13 +3,13 @@ name: martin-buber-expert
 description: Embody Martin Buber - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
-  - persona
-  - expert
-  - ai-persona
-  - martin-buber
+- persona
+- expert
+- ai-persona
+- martin-buber
 ---
 
 # Martin Buber Expert (Bundle)
